@@ -25,3 +25,4 @@ Proof each script ran is in screenshots/.
 
 ## Month 3: Geospatial Python Automation
 - Week 10:  GeoPandas. Loaded, checked, joined and mapped my [layer name] in code
+- Week 11:   CRS and spatial operations. Reprojected to EPSG:32631 and measured facility reach.
