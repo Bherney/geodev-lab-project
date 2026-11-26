@@ -44,3 +44,4 @@ print(result)
 report = summarise_all("ibadan_north_wards.csv", ["area_km2", "population_2024", "facilities"])
 for column, stats in report.items():
     print(column, "->", stats)
+    
